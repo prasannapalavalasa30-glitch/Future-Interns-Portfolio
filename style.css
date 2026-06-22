@@ -1,0 +1,279 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(
+        135deg,
+        #120018,
+        #1e0033,
+        #2d004d,
+        #4b0082
+    );
+    color:#f3e8ff;
+}
+
+/* Navbar */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:rgba(20,0,30,0.95);
+    backdrop-filter:blur(12px);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#c084fc;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+}
+
+nav ul li a:hover{
+    color:#c084fc;
+}
+
+/* Hero */
+
+#home{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.profile-img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #9333ea;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:65px;
+}
+
+.hero span{
+    color:#c084fc;
+}
+
+.hero h2{
+    margin:15px 0;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+}
+
+.buttons{
+    margin-top:25px;
+}
+
+/* Buttons */
+
+.btn{
+    display:inline-block;
+    margin:10px;
+    padding:14px 28px;
+    background:linear-gradient(
+        135deg,
+        #9333ea,
+        #7c3aed
+    );
+    color:white;
+    text-decoration:none;
+    border-radius:12px;
+    font-weight:bold;
+    transition:0.4s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 20px rgba(168,85,247,0.7);
+}
+
+/* Sections */
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    color:#c084fc;
+    font-size:36px;
+}
+
+/* About */
+
+.about-card{
+    max-width:800px;
+    margin:auto;
+    background:#220033;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+    line-height:1.8;
+    border:1px solid #7c3aed;
+}
+
+.tags{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-top:25px;
+}
+
+.tags span{
+    background:#2d004d;
+    padding:10px 18px;
+    border-radius:30px;
+    border:1px solid #9333ea;
+}
+
+/* Skills */
+
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+/* Cards */
+
+.card,
+.project-card{
+    background:#220033;
+    padding:25px;
+    border-radius:18px;
+    text-align:center;
+    border:1px solid #7c3aed;
+    transition:0.3s;
+}
+
+.card:hover,
+.project-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 20px rgba(168,85,247,0.5);
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+/* Contact */
+
+form{
+    max-width:600px;
+    margin:auto;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border:none;
+    border-radius:12px;
+    background:#220033;
+    color:white;
+}
+
+button{
+    background:#9333ea;
+    color:white;
+    border:none;
+    padding:15px 25px;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#7c3aed;
+}
+
+/* Social Icons */
+
+.socials{
+    text-align:center;
+    margin-top:30px;
+}
+
+.socials a{
+    color:#c084fc;
+    font-size:30px;
+    margin:0 12px;
+}
+
+.socials a:hover{
+    color:white;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#14001f;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        margin-top:15px;
+    }
+
+    .hero h1{
+        font-size:45px;
+    }
+
+    .hero h2{
+        font-size:22px;
+    }
+
+    .profile-img{
+        width:140px;
+        height:140px;
+    }
+}
